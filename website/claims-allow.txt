@@ -1,0 +1,13 @@
+# Structural numbers only. Every result on the page comes from claims.json display_values.
+# Year of the paper (IEEE S&P 2019), in the kicker, the paper heading and the sources list.
+2019
+# The paper's flag threshold: a label is flagged when its anomaly index is above 2.
+2
+# Axis tick labels on the norm chart (0 and 20 are already claim values).
+40
+60
+80
+# The 8-bit maximum level used to project each mask (floor of mask times 255).
+255
+# License version in the credit line (CC BY 4.0).
+4.0

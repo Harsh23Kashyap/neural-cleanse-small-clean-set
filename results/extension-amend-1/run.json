@@ -1,0 +1,25 @@
+{
+ "exit_code": 0,
+ "failed": [],
+ "failure_kept": false,
+ "finished": "2026-12-01T18:35:49+0530",
+ "outputs": [
+  "results/extension-amend-1/full/label_33.json",
+  "results/extension-amend-1/full/label_00.json",
+  "results/extension-amend-1/full/label_06.json",
+  "results/extension-amend-1/full/label_14.json",
+  "results/extension-amend-1/full/label_25.json",
+  "results/extension-amend-1/full/label_31.json",
+  "results/extension-amend-1/pool100/label_33.json",
+  "results/extension-amend-1/pool100/label_00.json",
+  "results/extension-amend-1/pool100/label_06.json",
+  "results/extension-amend-1/pool100/label_14.json",
+  "results/extension-amend-1/pool100/label_25.json",
+  "results/extension-amend-1/pool100/label_31.json",
+  "results/extension-amend-1/analysis.json"
+ ],
+ "ran": true,
+ "receipts": 12,
+ "started": "2026-12-01T18:12:08+0530",
+ "verdict": "supported"
+}

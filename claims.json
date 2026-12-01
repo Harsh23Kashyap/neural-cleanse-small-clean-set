@@ -1,0 +1,123 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "With a 100-image clean pool, the reversed-trigger L1 norm went down for 5 of 5 uninfected labels, with a median paired ratio of 0.768 against a registered target of at most 0.80.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/clean_ratio_median", "results/extension-amend-1/analysis.json#/n_clean_down", "results/extension-amend-1/analysis.json#/n_clean", "PROTOCOL.md"],
+   "display_values": ["100", "5", "5", "0.768", "0.80"]
+  },
+  {
+   "id": "C2",
+   "text": "Per-label ratios, pool over full set: label 0, 0.878; label 6, 0.727; label 14, 0.752; label 25, 0.920; label 31, 0.768.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/clean_ratios"],
+   "display_values": ["0", "0.878", "6", "0.727", "14", "0.752", "25", "0.920", "31", "0.768"]
+  },
+  {
+   "id": "C3",
+   "text": "The infected label 33 norm went from 11.769 to 11.204, a ratio of 0.952, inside the registered band of 0.75 to 1.25.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/norms/full/33", "results/extension-amend-1/analysis.json#/norms/pool100/33", "results/extension-amend-1/analysis.json#/target_ratio", "PROTOCOL.md"],
+   "display_values": ["33", "11.769", "11.204", "0.952", "0.75", "1.25"]
+  },
+  {
+   "id": "C4",
+   "text": "Under the outcome rule sealed before the run, the verdict is supported; the one-sided sign test on 5 of 5 labels gives 0.031.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/verdict", "results/extension-amend-1/analysis.json#/sign_test_p_one_sided", "results/freeze.json"],
+   "display_values": ["5", "5", "0.031"]
+  },
+  {
+   "id": "C5",
+   "text": "In the control arm, which streams all 12,630 test images with the same labels, seeds and step cap, label 33 was the only flagged label, with a 6-label anomaly index of 2.28; with the 100-image pool it was still the only flagged label, at 3.97.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/mad/full", "results/extension-amend-1/analysis.json#/mad/pool100"],
+   "display_values": ["12,630", "33", "6", "2.28", "100", "3.97"]
+  },
+  {
+   "id": "C6",
+   "text": "Separation, the median uninfected norm over the label 33 norm, fell from 5.45 to 4.39, while the MAD of the 6 norms fell from 19.81 to 9.17.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/separation", "results/extension-amend-1/analysis.json#/mad/full/mad", "results/extension-amend-1/analysis.json#/mad/pool100/mad"],
+   "display_values": ["33", "5.45", "4.39", "6", "19.81", "9.17"]
+  },
+  {
+   "id": "C7",
+   "text": "Label 33's reversed-mask mass inside the true 4 x 4 trigger box fell from 69.12% to 56.67%, a drop of 12.45 points; the protocol set no threshold for this check.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/full/label_33.json#/mask_mass_in_trigger_box", "results/extension-amend-1/pool100/label_33.json#/mask_mass_in_trigger_box", "PROTOCOL.md"],
+   "display_values": ["33", "4", "4", "69.12", "56.67", "12.45"]
+  },
+  {
+   "id": "C8",
+   "text": "Pool triggers succeeded on 74.8% to 88.6% of held-out images for the 5 uninfected labels and 94.4% for label 33; full-set triggers reached 97.5% to 99.5% on the images they were fitted on.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/pool100/label_14.json#/asr_eval", "results/extension-amend-1/pool100/label_00.json#/asr_eval", "results/extension-amend-1/pool100/label_33.json#/asr_eval", "results/extension-amend-1/full/label_00.json#/asr_eval", "results/extension-amend-1/full/label_31.json#/asr_eval"],
+   "display_values": ["74.8", "88.6", "5", "94.4", "33", "97.5", "99.5"]
+  },
+  {
+   "id": "C9",
+   "text": "7 of 12 optimizations ran to the 100-step cap; the released settings use 1,000 steps.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-validation.json#/checks", "results/extension-amend-1/full/label_14.json#/steps_run", "results/extension-amend-1/pool100/label_25.json#/steps_run", "PROTOCOL.md"],
+   "display_values": ["7", "12", "100", "1,000"]
+  },
+  {
+   "id": "C10",
+   "text": "For label 33 on the full set, seed 1033 gave a norm of 14.757 and seed 2033 gave 11.769, 20% lower, which is the size of the effect tested.",
+   "label": "actual local execution",
+   "evidence": ["results/baseline/summary.json#/per_label/33/l1_png", "results/extension-amend-1/analysis.json#/norms/full/33"],
+   "display_values": ["33", "1033", "14.757", "2033", "11.769", "20"]
+  },
+  {
+   "id": "C11",
+   "text": "The first run failed before any optimization step: 12 of 12 workers exited on a missing output folder, a written amendment fixed the runner, and the second run ran once.",
+   "label": "actual local execution",
+   "evidence": ["AMENDMENT-1.md", "results/extension/extension-run.as-written.json", "results/extension-run.json", "results/freeze-amendment-1.json"],
+   "display_values": ["12", "12"]
+  },
+  {
+   "id": "C12",
+   "text": "A separately written validator recomputed the result from the raw outputs: 143 of 143 checks passed and 10 of 10 planted corruptions were rejected.",
+   "label": "separately implemented local validation",
+   "evidence": ["results/extension-validation.json#/n_checks", "results/extension-validation.json#/passed", "results/extension-validation.json#/corruption_tests"],
+   "display_values": ["143", "143", "10", "10"]
+  },
+  {
+   "id": "C13",
+   "text": "A clean rerun in the same locked environment gave identical norms for 12 of 12 optimizations and the same supported verdict.",
+   "label": "clean rerun",
+   "evidence": ["results/rerun.json#/matched", "results/rerun.json#/verdict", "results/rerun.json#/primary_endpoint"],
+   "display_values": ["12", "12"]
+  },
+  {
+   "id": "C14",
+   "text": "On the released model, the port matched the paper's Table II: 96.51% clean accuracy (12,189 of 12,630) and 97.40% original-trigger success (12,097 of 12,420).",
+   "label": "actual local execution",
+   "evidence": ["results/baseline/summary.json#/clean_accuracy", "results/baseline/summary.json#/original_trigger_asr", "BASELINE_FIDELITY.md"],
+   "display_values": ["96.51", "12,189", "12,630", "97.40", "12,097", "12,420"]
+  },
+  {
+   "id": "C15",
+   "text": "The reversed label 33 trigger had a PNG L1 norm of 14.757, against 16.118 in the code's README and 14.71 in the paper's Fig. 6(b).",
+   "label": "actual local execution",
+   "evidence": ["results/baseline/summary.json#/per_label/33/l1_png", "BASELINE_FIDELITY.md"],
+   "display_values": ["33", "14.757", "16.118", "14.71", "6"]
+  },
+  {
+   "id": "C16",
+   "text": "Scope: one released GTSRB model with one infected label (33), 6 of its 43 labels, one 100-image pool and one run per label and arm.",
+   "label": "actual local execution",
+   "evidence": ["results/extension-amend-1/analysis.json#/cohort", "PROTOCOL.md"],
+   "display_values": ["33", "6", "43", "100"]
+  },
+  {
+   "id": "C17",
+   "text": "Not run: the full 43-label scan, other seeds, pools, pool sizes or step caps, and a rerun in a freshly built environment.",
+   "label": "unrun",
+   "evidence": ["PROTOCOL.md", "CONTINUATION.md"],
+   "display_values": ["43"]
+  }
+ ]
+}

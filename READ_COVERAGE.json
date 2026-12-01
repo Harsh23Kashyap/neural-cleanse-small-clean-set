@@ -1,0 +1,69 @@
+{
+  "paper": {
+    "title": "Neural Cleanse: Identifying and Mitigating Backdoor Attacks in Neural Networks",
+    "version": "IEEE S&P 2019 camera-ready PDF from the author's publications page (IEEE PDF eXpress stamp 12/18/2018); no DOI verified",
+    "url": "https://people.cs.uchicago.edu/~ravenben/publications/pdf/backdoor-sp19.pdf",
+    "pdf_sha256": "413c75d15bda3b6d4e3230d037f90de0ac1a1e2a97e37cf53a0ff0e48e7c305b"
+  },
+  "depth": "express",
+  "sections_read": [
+    "Abstract",
+    "I Introduction",
+    "II Background, first part (page 2, to the BadNets description)",
+    "III Overview of the defense: Key Intuition, Observations 1 and 2, Detecting Backdoors steps 1 to 3",
+    "IV Detailed Detection Methodology: reverse engineering triggers (Eq. 2, Eq. 3), MAD outlier detection, low-cost detection for many labels",
+    "V-A Experiment Setup, Table I, Table II, BadNets and Trojan Attack configuration",
+    "V-B Detection Performance, Figure 3, Figure 4, Figure 5, low-cost detection results",
+    "V-C Identification of original trigger: end-to-end effectiveness, visual similarity, Figure 6 and Figure 7 captions",
+    "VII introduction: list of 5 advanced backdoor variants (page 11)",
+    "VII-E Source-label-specific (Partial) Backdoors, final paragraph on cost (page 13)",
+    "IX Conclusion, limitations paragraph (page 13)"
+  ],
+  "pages_total": 17,
+  "pages_read": 5,
+  "pages_read_list": [1, 4, 5, 6, 7],
+  "pages_skimmed": 12,
+  "pages_skimmed_list": [2, 3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17],
+  "partial_passages_read_on_skimmed_pages": [
+    "page 2: Background up to the BadNets description",
+    "page 8: Section V-C through the start of 'Similarity in Neuron Activations'",
+    "page 11: Section VII list of 5 advanced backdoor variants",
+    "page 13: end of Section VII-E and the Conclusion limitations paragraph"
+  ],
+  "figures_total": 22,
+  "tables_total": 10,
+  "figures_inspected": [
+    "Fig. 3 (rendered image of page 7)",
+    "Fig. 4 (rendered image of page 7)",
+    "Fig. 5 (rendered image of page 7)",
+    "Table II (rendered image of page 6)",
+    "Table I (text extraction)",
+    "Fig. 6 and Fig. 7 (caption text only, images not inspected)"
+  ],
+  "code": {
+    "repo": "https://github.com/bolunwang/backdoor",
+    "commit": "e8577747d4670366a02db3818bf60f978d4c6421",
+    "license": "MIT",
+    "files_read": [
+      {"path": "README.md", "lines": 102, "note": "read in full (trailing blank lines included)"},
+      {"path": "LICENSE", "lines": 21, "note": "read in full"},
+      {"path": "mad_outlier_detection.py", "lines": 98, "note": "read in full"},
+      {"path": "gtsrb_visualize_example.py", "lines": 67, "note": "lines 20 to 75 (parameters) and 92 to 102 (data loading) of 230"},
+      {"path": "visualizer.py", "lines": 40, "note": "grep of 40 key lines (tanh parameterization, loss, Adam settings, cost schedule, early stop) of 466; not read in full"}
+    ]
+  },
+  "excluded": [
+    {"path": "injection/", "reason": "backdoor injection code; the reproduction scans the released infected model and does not retrain"},
+    {"path": "triggers/", "reason": "trigger images, not code"},
+    {"path": "utils_backdoor.py", "reason": "only the load_dataset call site was seen; read it in the execution stage before running"},
+    {"path": "paper Section VI (mitigation) and Appendix", "reason": "not the reproduced result; skimmed only"}
+  ],
+  "open_questions": [
+    "The README reference output flags label 33 with a reversed-trigger L1 norm of 16.117647 and anomaly index 3.652087, while the Fig. 6(b) caption gives a GTSRB reversed-trigger L1 norm of 14.71. Neither source says which run produced which number.",
+    "Is the released h5 model the exact model behind Fig. 3? The README calls it 'a sample of infected model for traffic sign recognition'.",
+    "License of the underlying GTSRB images inside data/gtsrb_dataset_int.h5 was not verified.",
+    "CPU wall-clock time of the 43-label scan on this laptop is unmeasured; the README's 'roughly 10 min' names no hardware.",
+    "Whether the Keras 2.2.2 h5 file loads in a current Keras, or its weights must be read with h5py into a PyTorch copy of the Table VIII architecture, is untested.",
+    "Fig. 3 bar heights for GTSRB were read by eye from the plot (infected about 3.6, clean about 1.6); the paper prints no exact values."
+  ]
+}

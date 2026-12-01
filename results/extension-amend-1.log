@@ -1,0 +1,4 @@
+started 2026-12-01T18:10:19+0530
+{"verdict": "supported", "clean_ratio_median": 0.7679696818298775, "target_ratio": 0.9520159963696182, "target_index": {"full": 2.28479500860546, "pool100": 3.9687000152709895}}
+exit 0
+finished 2026-12-01T18:35:50+0530

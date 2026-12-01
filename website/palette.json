@@ -1,0 +1,28 @@
+{
+ "pairs": [
+  {"name": "light primary text on page", "fg": "#1c1b19", "bg": "#f5f4f0", "kind": "text"},
+  {"name": "light primary text on surface", "fg": "#1c1b19", "bg": "#fdfcfa", "kind": "text"},
+  {"name": "light secondary text on page", "fg": "#46443f", "bg": "#f5f4f0", "kind": "text"},
+  {"name": "light secondary text on surface", "fg": "#46443f", "bg": "#fdfcfa", "kind": "text"},
+  {"name": "light muted text on page", "fg": "#625f59", "bg": "#f5f4f0", "kind": "text"},
+  {"name": "light muted text on surface", "fg": "#625f59", "bg": "#fdfcfa", "kind": "text"},
+  {"name": "light accent text on page", "fg": "#b1161d", "bg": "#f5f4f0", "kind": "text"},
+  {"name": "light accent text on surface", "fg": "#b1161d", "bg": "#fdfcfa", "kind": "text"},
+  {"name": "light accent trigger box and chart mark on surface", "fg": "#f23030", "bg": "#fdfcfa", "kind": "ui"},
+  {"name": "light control border on surface", "fg": "#85827b", "bg": "#fdfcfa", "kind": "ui"},
+  {"name": "light chart ink on surface", "fg": "#1c1b19", "bg": "#fdfcfa", "kind": "ui"},
+  {"name": "light focus ring on page", "fg": "#1c1b19", "bg": "#f5f4f0", "kind": "ui"},
+  {"name": "dark primary text on page", "fg": "#eeece8", "bg": "#151413", "kind": "text"},
+  {"name": "dark primary text on surface", "fg": "#eeece8", "bg": "#1e1d1b", "kind": "text"},
+  {"name": "dark secondary text on page", "fg": "#c9c6bf", "bg": "#151413", "kind": "text"},
+  {"name": "dark secondary text on surface", "fg": "#c9c6bf", "bg": "#1e1d1b", "kind": "text"},
+  {"name": "dark muted text on page", "fg": "#a3a098", "bg": "#151413", "kind": "text"},
+  {"name": "dark muted text on surface", "fg": "#a3a098", "bg": "#1e1d1b", "kind": "text"},
+  {"name": "dark accent text on page", "fg": "#ff7a70", "bg": "#151413", "kind": "text"},
+  {"name": "dark accent text on surface", "fg": "#ff7a70", "bg": "#1e1d1b", "kind": "text"},
+  {"name": "dark accent trigger box and chart mark on surface", "fg": "#f23030", "bg": "#1e1d1b", "kind": "ui"},
+  {"name": "dark control border on surface", "fg": "#7f7b74", "bg": "#1e1d1b", "kind": "ui"},
+  {"name": "dark chart ink on surface", "fg": "#eeece8", "bg": "#1e1d1b", "kind": "ui"},
+  {"name": "dark focus ring on page", "fg": "#eeece8", "bg": "#151413", "kind": "ui"}
+ ]
+}

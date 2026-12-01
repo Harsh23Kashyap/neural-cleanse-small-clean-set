@@ -1,0 +1,71 @@
+{
+ "exit_code": 1,
+ "failed": [
+  {
+   "arm": "full",
+   "label": 33,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 0,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 6,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 14,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 25,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 31,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 33,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 0,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 6,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 14,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 25,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 31,
+   "returncode": 1
+  }
+ ],
+ "failure_kept": true,
+ "outputs": [
+  "results/extension/analysis.json"
+ ],
+ "ran": true,
+ "verdict": "inconclusive"
+}

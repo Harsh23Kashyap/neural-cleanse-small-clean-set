@@ -1,0 +1,80 @@
+{
+ "cohort": [
+  33,
+  0,
+  6,
+  14,
+  25,
+  31
+ ],
+ "failed": [
+  {
+   "arm": "full",
+   "label": 33,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 0,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 6,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 14,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 25,
+   "returncode": 1
+  },
+  {
+   "arm": "full",
+   "label": 31,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 33,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 0,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 6,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 14,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 25,
+   "returncode": 1
+  },
+  {
+   "arm": "pool100",
+   "label": 31,
+   "returncode": 1
+  }
+ ],
+ "finished_at": "2026-12-01T18:07:15+0530",
+ "label": "actual local execution",
+ "norms": {
+  "full": {},
+  "pool100": {}
+ },
+ "reason": "failed runs",
+ "verdict": "inconclusive"
+}

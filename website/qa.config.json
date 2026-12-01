@@ -1,0 +1,18 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["nc-pool-bench"],
+  "steps": [
+    {"name": "choose label 6", "actions": [{"click": "[data-label='6']"}], "expect": [{"text": ["#case-title", "Label 6"]}, {"text": ["#case-ratio", "0\\.727"]}, {"count": [".pick[aria-pressed='true']", 1]}]},
+    {"name": "choose label 25", "actions": [{"click": "[data-label='25']"}], "expect": [{"text": ["#case-title", "Label 25"]}, {"text": ["#case-ratio", "0\\.920"]}, {"text": ["#case-evidence", "the pool arm only"]}]},
+    {"name": "choose label 33", "actions": [{"click": "[data-label='33']"}], "expect": [{"text": ["#case-title", "Label 33, the infected label"]}, {"text": ["#case-ratio", "0\\.952"]}, {"text": ["#case-evidence", "69\\.12% full set, 56\\.67% pool"]}]},
+    {"name": "open methods and limits", "actions": [{"click": "#limits summary"}], "expect": [{"visible": "#limits .details-body"}]},
+    {"name": "play then pause the tour", "actions": [{"click": "#play"}, {"wait": 300}, {"click": "#play"}], "expect": [{"text": ["#playstate", "paused"]}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}, {"visible": "#tour-off"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "colorSchemes": ["dark"],
+  "export": {"before": [{"click": "[data-label='14']"}], "trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}
